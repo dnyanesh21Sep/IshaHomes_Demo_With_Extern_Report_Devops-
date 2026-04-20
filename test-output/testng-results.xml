@@ -2,40 +2,40 @@
 <testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-04-19T12:40:00 IST" name="Default Suite" finished-at="2026-04-19T12:40:45 IST" duration-ms="45148">
+  <suite started-at="2026-04-20T14:35:44 IST" name="Default Suite" finished-at="2026-04-20T14:36:25 IST" duration-ms="40617">
     <groups>
     </groups>
-    <test started-at="2026-04-19T12:40:00 IST" name="IshaHomes_Demo_With_Extern_Report_Devops" finished-at="2026-04-19T12:40:45 IST" duration-ms="45148">
+    <test started-at="2026-04-20T14:35:44 IST" name="IshaHomes_Demo_With_Extern_Report_Devops" finished-at="2026-04-20T14:36:25 IST" duration-ms="40617">
       <class name="tests.IshaHomeTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.IshaHomeTest@515c6049]" started-at="2026-04-19T12:40:00 IST" name="setUp" finished-at="2026-04-19T12:40:10 IST" duration-ms="10605" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.IshaHomeTest@65fb9ffc]" started-at="2026-04-20T14:35:44 IST" name="setUp" finished-at="2026-04-20T14:35:53 IST" duration-ms="8643" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="verifyCompletedProject()[pri:0, instance:tests.IshaHomeTest@515c6049]" started-at="2026-04-19T12:40:10 IST" name="verifyCompletedProject" finished-at="2026-04-19T12:40:18 IST" duration-ms="7282" status="PASS">
+        <test-method signature="verifyCompletedProject()[pri:0, instance:tests.IshaHomeTest@65fb9ffc]" started-at="2026-04-20T14:35:53 IST" name="verifyCompletedProject" finished-at="2026-04-20T14:35:59 IST" duration-ms="5913" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyCompletedProject -->
-        <test-method signature="ClickOnCompleterProject()[pri:0, instance:tests.IshaHomeTest@515c6049]" started-at="2026-04-19T12:40:18 IST" name="ClickOnCompleterProject" finished-at="2026-04-19T12:40:21 IST" depends-on-methods="tests.IshaHomeTest.verifyCompletedProject" duration-ms="3666" status="PASS">
+        <test-method signature="ClickOnCompleterProject()[pri:0, instance:tests.IshaHomeTest@65fb9ffc]" started-at="2026-04-20T14:35:59 IST" name="ClickOnCompleterProject" finished-at="2026-04-20T14:36:02 IST" depends-on-methods="tests.IshaHomeTest.verifyCompletedProject" duration-ms="3151" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ClickOnCompleterProject -->
-        <test-method signature="countCompletedProjects()[pri:0, instance:tests.IshaHomeTest@515c6049]" started-at="2026-04-19T12:40:21 IST" name="countCompletedProjects" finished-at="2026-04-19T12:40:22 IST" depends-on-methods="tests.IshaHomeTest.ClickOnCompleterProject" duration-ms="1177" status="PASS">
+        <test-method signature="countCompletedProjects()[pri:0, instance:tests.IshaHomeTest@65fb9ffc]" started-at="2026-04-20T14:36:02 IST" name="countCompletedProjects" finished-at="2026-04-20T14:36:03 IST" depends-on-methods="tests.IshaHomeTest.ClickOnCompleterProject" duration-ms="911" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- countCompletedProjects -->
-        <test-method signature="ScrollDown()[pri:0, instance:tests.IshaHomeTest@515c6049]" started-at="2026-04-19T12:40:22 IST" name="ScrollDown" finished-at="2026-04-19T12:40:24 IST" depends-on-methods="tests.IshaHomeTest.countCompletedProjects" duration-ms="2019" status="PASS">
+        <test-method signature="ScrollDown()[pri:0, instance:tests.IshaHomeTest@65fb9ffc]" started-at="2026-04-20T14:36:03 IST" name="ScrollDown" finished-at="2026-04-20T14:36:05 IST" depends-on-methods="tests.IshaHomeTest.countCompletedProjects" duration-ms="2025" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ScrollDown -->
-        <test-method signature="ClickOnContactUs()[pri:0, instance:tests.IshaHomeTest@515c6049]" started-at="2026-04-19T12:40:24 IST" name="ClickOnContactUs" finished-at="2026-04-19T12:40:27 IST" depends-on-methods="tests.IshaHomeTest.ScrollDown" duration-ms="2909" status="PASS">
+        <test-method signature="ClickOnContactUs()[pri:0, instance:tests.IshaHomeTest@65fb9ffc]" started-at="2026-04-20T14:36:05 IST" name="ClickOnContactUs" finished-at="2026-04-20T14:36:07 IST" depends-on-methods="tests.IshaHomeTest.ScrollDown" duration-ms="1948" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ClickOnContactUs -->
-        <test-method signature="verifyEmailDetails()[pri:0, instance:tests.IshaHomeTest@515c6049]" started-at="2026-04-19T12:40:27 IST" name="verifyEmailDetails" finished-at="2026-04-19T12:40:38 IST" depends-on-methods="tests.IshaHomeTest.ClickOnContactUs" duration-ms="10655" status="PASS">
+        <test-method signature="verifyEmailDetails()[pri:0, instance:tests.IshaHomeTest@65fb9ffc]" started-at="2026-04-20T14:36:07 IST" name="verifyEmailDetails" finished-at="2026-04-20T14:36:18 IST" depends-on-methods="tests.IshaHomeTest.ClickOnContactUs" duration-ms="10546" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyEmailDetails -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.IshaHomeTest@515c6049]" started-at="2026-04-19T12:40:38 IST" name="tearDown" finished-at="2026-04-19T12:40:45 IST" duration-ms="6768" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.IshaHomeTest@65fb9ffc]" started-at="2026-04-20T14:36:18 IST" name="tearDown" finished-at="2026-04-20T14:36:25 IST" duration-ms="7397" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
