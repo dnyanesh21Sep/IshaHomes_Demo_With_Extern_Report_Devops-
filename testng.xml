@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
 <suite name="All Test Suite">
-    <test verbose="2" preserve-order="true" name="IshaHomeTests">
+    <test verbose="2" preserve-order="true" name="C:/Users/2478588/OneDrive - Cognizant/Desktop/Interim_Project/IshaHomes_Demo/src/test/java/tests/IshaHomeTest.java">
         <classes>
             <class name="tests.IshaHomeTest">
                 <methods>
