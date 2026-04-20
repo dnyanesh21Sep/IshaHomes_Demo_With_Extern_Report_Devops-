@@ -47,19 +47,21 @@ public class ContactUsPage
         String contactUrl = "";
 
         try {
-            // Normal click
             contactBtn.click();
-            contactUrl = driver.getCurrentUrl();
-            System.out.println("Contact Us url " + contactUrl);
         } catch (Exception e) {
-            // JS click fallback
             js.executeScript("arguments[0].click();", contactBtn);
         }
 
-        System.out.println("Successfully clicked on Contact Us.");
+// Capture URL AFTER the try/catch, regardless of which click worked
+        try {
+            new WebDriverWait(driver, Duration.ofSeconds(5))
+                    .until(ExpectedConditions.urlContains("contact"));
+            contactUrl = driver.getCurrentUrl();
+        } catch (Exception e) {
+            contactUrl = driver.getCurrentUrl();
+        }
         return contactUrl;
     }
-
     /*
      * Captures screenshot of email element
      * Returns email text
