@@ -216,7 +216,7 @@ public class IshaHomeTest {
                 contact.ClickOnContact().toString().trim();
 
         // Validate navigation
-        Assert.assertEquals(expUrl, actualUrl);
+        Assert.assertEquals(actualUrl, expUrl);
 
         // Capture screenshot
         String screenshotPath =
